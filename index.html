@@ -107,9 +107,11 @@ p,dd{text-wrap:pretty;word-break:auto-phrase}
 
 /* ---------- ファーストビュー：山の夜に、灯りがひとつ ---------- */
 .hero{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:100vh;min-height:100svh;overflow:hidden;isolation:isolate;background:var(--color-night);color:var(--color-white)}
-.hero-photo{position:absolute;inset:0 0 24%;z-index:-2;overflow:hidden}
-.hero-photo img{object-position:44% 50%;background:var(--color-night);animation:slow-zoom 20s ease-out both}
-.hero-photo::after{content:"";position:absolute;inset:0 0 -1px;background:linear-gradient(180deg,rgba(22,35,44,.64) 0,rgba(22,35,44,.4) 48%,var(--color-night) 100%)}
+.hero{--hero-height:100svh;--text-room:236px;--scene:max(100vw,(var(--hero-height) - var(--text-room)) * 1.416);--scene-left:max(100vw - var(--scene),var(--scene) * -.22)}
+.hero-photo{position:absolute;inset:0;z-index:-2;overflow:hidden}
+.hero-scene{position:absolute;top:min(0px,var(--hero-height) - var(--text-room) - var(--scene) * .706);left:var(--scene-left);width:var(--scene);aspect-ratio:3/4;transform-origin:38% 47%;animation:slow-zoom 20s ease-out both}
+.hero-photo img{background:var(--color-night);filter:brightness(.44) saturate(.4) contrast(1.12)}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,35,44,.56) 0,rgba(22,35,44,.24) 48%,rgba(22,35,44,.32) calc(100% - var(--text-room) - 24px),var(--color-night) calc(100% - var(--text-room) + 56px))}
 @keyframes slow-zoom{from{transform:scale(1)}to{transform:scale(1.08)}}
 .hero-title{position:absolute;top:calc(72px + env(safe-area-inset-top));right:var(--gutter);display:flex;flex-direction:row-reverse;gap:16px;writing-mode:horizontal-tb}
 .hero-name{display:flex;flex-direction:row-reverse;align-items:flex-start;gap:8px;line-height:1}
@@ -119,54 +121,43 @@ p,dd{text-wrap:pretty;word-break:auto-phrase}
 .hero-copy{padding-top:8px;writing-mode:vertical-rl;font-family:var(--font-heading);font-size:min(6.2vw,3.4svh);line-height:1.7;letter-spacing:.12em}
 .hero-copy .line:nth-child(2){padding-top:1em}
 .hero-copy .line:nth-child(3){padding-top:2em}
-.hero-house{width:128%;margin:0 -14% -16px}
-.house{display:block;width:100%;height:auto;overflow:visible}
-.hero-text{position:relative;padding:0 var(--gutter) calc(24px + env(safe-area-inset-bottom));background:var(--color-night)}
+.hero-text{position:relative;padding:0 var(--gutter) calc(24px + env(safe-area-inset-bottom))}
 .hero-sub{margin-bottom:16px}
-@media (max-width:767px) and (max-height:700px){.hero-title{top:64px}.hero-main{font-size:min(24vw,12.5svh)}.hero-copy{font-size:min(5.6vw,3.1svh)}.hero-house{width:104%;margin-inline:-2%}}
-@media (max-width:767px) and (max-height:620px){.hero-text{padding-bottom:16px}.hero-sub{margin-bottom:8px;font-size:16px;line-height:1.6}}
+@media (max-width:767px) and (max-height:700px){.hero-title{top:64px}.hero-main{font-size:min(24vw,12.5svh)}.hero-copy{font-size:min(5.6vw,3.1svh)}}
+@media (max-width:767px) and (max-height:620px){.hero{--text-room:212px}.hero-text{padding-bottom:16px}.hero-sub{margin-bottom:8px;font-size:16px;line-height:1.6}}
 
-/* 家の絵 */
-.ground,.bush{fill:var(--color-night)}
-.wall{fill:#0e181f}
-.entrance{fill:#080f14}
-.pillar{fill:#1b2932}
-.veranda{fill:#3a4c58}
-.eaves{fill:#5a6b76}
-.ridge{fill:#465965}
-.seams{fill:none;stroke:#0f1a21;stroke-width:1.2;opacity:.7}
-.shoji .paper{fill:#22323c}
-.lattice{fill:none;stroke:#0e181f;stroke-width:1.6}
-.board{fill:#17242d}
-.is-lit .paper{fill:var(--color-shoji);animation:light-on 1.4s ease-out calc(.9s + var(--turn) * .3s) both}
-.is-lit .lattice{stroke:#5b4a30}
-.glow,.spill{animation:glow-on 2.4s ease-out 1.2s both}
-.spill{fill:url(#spill-tone)}
-@keyframes light-on{from{fill:#22323c}to{fill:var(--color-shoji)}}
-@keyframes glow-on{from{opacity:0}to{opacity:1}}
+/* 窓の灯り：写真の窓の位置に重ねる */
+.window-light{position:absolute;inset:0;width:100%;height:100%}
+.pane{fill:#ffdc98;animation:glow-on 1.4s ease-out calc(.9s + var(--turn) * .3s) both}
+.glow{animation:glow-on 2.4s ease-out 1.2s both}
+@keyframes glow-on{from{opacity:0}}
 
 @media (min-width:768px){
   .hero-title{gap:24px}
   .hero-main{font-size:min(20vw,15svh)}
   .hero-kind{font-size:22px}
   .hero-copy{font-size:32px}
-  .hero-house{width:112%;margin-inline:-6%}
+  .hero{--text-room:176px}
   .hero-text{padding-bottom:40px}
   .hero-text .actions{grid-template-columns:1fr 1fr;gap:16px}
 }
 @media (min-width:1024px){
-  .hero-photo{inset:0 0 8%}
-  .hero-photo img{object-position:50% 50%}
-  .hero-photo::after{background:linear-gradient(180deg,rgba(22,35,44,.6) 0,rgba(22,35,44,.24) 48%,var(--color-night) 100%)}
+  .hero{--scene:max(100vw,96svh);--scene-left:0px}
+  .hero-scene{top:calc(52svh - var(--scene) * .55)}
+  .hero-photo::after{background:linear-gradient(180deg,rgba(22,35,44,.6) 0,rgba(22,35,44,.16) 48%,rgba(22,35,44,.32) 80%,var(--color-night) 100%)}
   .hero-title{top:104px;right:64px;gap:40px}
   .hero-main{font-size:min(15vw,17svh)}
   .hero-kind{font-size:26px}
   .hero-copy{font-size:min(3vw,4.6svh)}
-  .hero-house{width:min(68vw,124svh);margin:0 0 24px -3vw}
   .hero-text{position:absolute;right:64px;bottom:56px;width:320px;padding:0;background:none}
   .hero-text .actions{grid-template-columns:1fr;gap:8px}
-  .hero::after{content:"";position:absolute;inset:auto 0 0;z-index:-1;height:12%;background:var(--color-night)}
 }
+@media (min-width:1024px) and (max-height:760px){
+  .hero-title{top:88px}
+  .hero-main{font-size:min(15vw,17svh,(100svh - 352px) / 3.1)}
+  .hero-copy{font-size:max(16px,min(3vw,4.6svh,(100svh - 352px) / 11.4))}
+}
+@media (max-width:1023px) and (max-height:500px) and (orientation:landscape){.hero{--hero-height:560px;min-height:560px}}
 
 /* ---------- 選ばれる理由：縦書きの見出しを、写真の脇に ---------- */
 .reason-item+.reason-item{margin-top:80px}
@@ -294,7 +285,7 @@ p,dd{text-wrap:pretty;word-break:auto-phrase}
 .js .fade.is-shown{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){
   .js .fade{opacity:1;transform:none;transition:none}
-  .hero-photo img,.is-lit .paper,.glow,.spill{animation:none}
+  .hero-scene,.pane,.glow{animation:none}
   .tel-bar,.button,.faq-mark::before,.faq-mark::after{transition:none}
 }
 </style>
@@ -312,34 +303,19 @@ p,dd{text-wrap:pretty;word-break:auto-phrase}
   <!-- ファーストビュー -->
   <section class="hero" id="hero" aria-label="農家民宿 久里庵の紹介">
     <div class="hero-photo">
-      <img src="https://images.unsplash.com/photo-1469155669032-d47a7c1914d4?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
-        srcset="https://images.unsplash.com/photo-1469155669032-d47a7c1914d4?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1469155669032-d47a7c1914d4?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
-        sizes="(max-aspect-ratio:3/2) 150vh, 100vw" width="1600" height="1067" loading="eager" fetchpriority="high"
-        alt="夕暮れの雲が下りる、美山を思わせる杉山の稜線"
-        onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1578554700872-ef0e27c46d37?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
-    </div>
-    <div class="hero-house">
-      <svg class="house" viewBox="0 0 800 372" aria-hidden="true" focusable="false">
-        <defs>
-          <linearGradient id="roof-tone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#33444f"/><stop offset="1" stop-color="#15212a"/></linearGradient>
-          <radialGradient id="light-tone"><stop offset="0" stop-color="#f7e6c0" stop-opacity=".44"/><stop offset=".6" stop-color="#f7e6c0" stop-opacity=".12"/><stop offset="1" stop-color="#f7e6c0" stop-opacity="0"/></radialGradient>
-          <linearGradient id="spill-tone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e6c0" stop-opacity=".28"/><stop offset="1" stop-color="#f7e6c0" stop-opacity="0"/></linearGradient>
-        </defs>
-        <path class="ground" d="M0 336Q180 322 400 326T800 334V372H0z"/>
-        <path class="wall" d="M112 214H688V326H112z"/>
-        <g class="shoji"><path class="paper" d="M128 242h36v58h-36z"/><path class="lattice" d="M146 242V300M128 257H164M128 271H164M128 286H164"/><path class="board" d="M128 300h36v18h-36z"/></g><g class="shoji"><path class="paper" d="M168 242h36v58h-36z"/><path class="lattice" d="M186 242V300M168 257H204M168 271H204M168 286H204"/><path class="board" d="M168 300h36v18h-36z"/></g><g class="shoji"><path class="paper" d="M592 242h36v58h-36z"/><path class="lattice" d="M610 242V300M592 257H628M592 271H628M592 286H628"/><path class="board" d="M592 300h36v18h-36z"/></g><g class="shoji"><path class="paper" d="M632 242h36v58h-36z"/><path class="lattice" d="M650 242V300M632 257H668M632 271H668M632 286H668"/><path class="board" d="M632 300h36v18h-36z"/></g>
-        <path class="entrance" d="M452 236h112v88h-112z"/><path class="lattice" d="M508 236v88M452 236v88M564 236v88"/>
-        <ellipse class="glow" cx="322" cy="282" rx="250" ry="84" fill="url(#light-tone)"/>
-        <g class="shoji is-lit" style="--turn:0"><path class="paper" d="M228 242h44v58h-44z"/><path class="lattice" d="M250 242V300M228 257H272M228 271H272M228 286H272"/><path class="board" d="M228 300h44v18h-44z"/></g><g class="shoji is-lit" style="--turn:1"><path class="paper" d="M276 242h44v58h-44z"/><path class="lattice" d="M298 242V300M276 257H320M276 271H320M276 286H320"/><path class="board" d="M276 300h44v18h-44z"/></g><g class="shoji is-lit" style="--turn:2"><path class="paper" d="M324 242h44v58h-44z"/><path class="lattice" d="M346 242V300M324 257H368M324 271H368M324 286H368"/><path class="board" d="M324 300h44v18h-44z"/></g><g class="shoji is-lit" style="--turn:3"><path class="paper" d="M372 242h44v58h-44z"/><path class="lattice" d="M394 242V300M372 257H416M372 271H416M372 286H416"/><path class="board" d="M372 300h44v18h-44z"/></g>
-        <path class="pillar" d="M112 214h9v112h-9zM206 214h10v112h-10zM428 214h10v112h-10zM578 214h9v112h-9zM679 214h9v112h-9z"/>
-        <path class="veranda" d="M196 319H444v7H196zM214 326h6v8h-6zM424 326h6v8h-6z"/>
-        <path fill="url(#roof-tone)" d="M288 50H512Q568 146 758 208L750 218H50L42 208Q232 146 288 50z"/>
-        <path class="seams" d="M292 58Q193 130 54 214M302 58Q212 130 85 214M312 58Q231 130 116 214M321 58Q249 130 148 214M331 58Q268 130 180 214M341 58Q287 130 211 214M351 58Q306 130 242 214M361 58Q325 130 274 214M371 58Q344 130 306 214M380 58Q362 130 337 214M390 58Q381 130 368 214M400 58Q400 130 400 214M410 58Q419 130 432 214M420 58Q438 130 463 214M429 58Q456 130 494 214M439 58Q475 130 526 214M449 58Q494 130 558 214M459 58Q513 130 589 214M469 58Q532 130 620 214M479 58Q551 130 652 214M488 58Q569 130 684 214M498 58Q588 130 715 214M508 58Q607 130 746 214"/>
-        <path class="eaves" d="M50 216H750L728 230H72z"/>
-        <path class="ridge" d="M276 36H524L518 56H282zM270 30H530V38H270z"/>
-        <path class="spill" d="M222 334H424L470 362H176z"/>
-        <path class="bush" d="M0 372V330Q14 300 40 306Q58 280 86 296Q116 292 120 320Q140 326 142 350L150 372zM800 372V322Q776 288 750 304Q724 286 706 312Q676 312 674 340Q656 350 654 372z"/>
-      </svg>
+      <div class="hero-scene">
+        <img src="https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=60&amp;w=1600&amp;auto=format&amp;fit=crop"
+          srcset="https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=60&amp;w=1080&amp;auto=format&amp;fit=crop 1080w, https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=60&amp;w=1600&amp;auto=format&amp;fit=crop 1600w, https://images.unsplash.com/photo-1560931607-18ef1c47f765?q=60&amp;w=2400&amp;auto=format&amp;fit=crop 2400w"
+          sizes="(max-width:767px) 170vw, 110vw" width="1600" height="2133" loading="eager" fetchpriority="high"
+          alt="霧の流れる杉山のふもとに、田んぼに面して建つ木と白壁の農家。窓に灯りがともる"
+          onerror="this.onerror=null;this.srcset='';this.nextElementSibling.remove();this.src='https://images.unsplash.com/photo-1469155669032-d47a7c1914d4?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+        <svg class="window-light" viewBox="0 0 3024 4032" aria-hidden="true" focusable="false">
+          <defs><radialGradient id="light-tone"><stop offset="0" stop-color="#ffdc98" stop-opacity=".7"/><stop offset=".4" stop-color="#ffdc98" stop-opacity=".24"/><stop offset="1" stop-color="#ffdc98" stop-opacity="0"/></radialGradient><radialGradient id="shade-tone"><stop offset="0" stop-color="#0c1317" stop-opacity=".9"/><stop offset=".6" stop-color="#0c1317" stop-opacity=".7"/><stop offset="1" stop-color="#0c1317" stop-opacity="0"/></radialGradient></defs>
+          <ellipse cx="490" cy="2110" rx="400" ry="150" fill="url(#shade-tone)"/>
+          <ellipse class="glow" cx="1058" cy="1890" rx="250" ry="150" fill="url(#light-tone)"/><ellipse class="glow" cx="1454" cy="2070" rx="160" ry="90" fill="url(#light-tone)"/>
+          <rect class="pane" style="--turn:0" x="1000" y="1846" width="25" height="70"/><rect class="pane" style="--turn:1" x="1028" y="1847" width="26" height="70"/><rect class="pane" style="--turn:2" x="1059" y="1848" width="27" height="69"/><rect class="pane" style="--turn:3" x="1091" y="1849" width="26" height="68"/><rect class="pane" style="--turn:3" x="1413" y="2053" width="18" height="33"/><rect class="pane" style="--turn:4" x="1440" y="2049" width="19" height="37"/><rect class="pane" style="--turn:5" x="1464" y="2046" width="20" height="37"/><rect class="pane" style="--turn:6" x="1486" y="2044" width="11" height="34"/>
+        </svg>
+      </div>
     </div>
     <div class="hero-title">
       <h1 class="hero-name"><span class="hero-kind">農家民宿 </span><span class="hero-main">久里庵</span></h1>
