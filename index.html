@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>農家民宿 久里庵｜美山町の農家民宿</title>
+<meta name="description" content="農家民宿 久里庵は、京都府南丹市美山町にある築200年の農家の宿です。お迎えするのは1日1組、4名まで。かやぶきの里までは車で10分、江和田中の山里にあります。ご宿泊のお問い合わせは、電話かメールで宿へ直接どうぞ。">
+<meta property="og:title" content="農家民宿 久里庵｜美山町の農家民宿">
+<meta property="og:description" content="美山の夜、築200年の家に灯りひとつ。1日1組、4名までの農家民宿です。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1469155669032-d47a7c1914d4?q=80&amp;w=1200&amp;h=630&amp;auto=format&amp;fit=crop">
+<meta name="theme-color" content="#16232c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2316232c'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23ffffff' font-family='serif'%3E久%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&amp;family=Zen+Antique&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  "name": "農家民宿 久里庵",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "京都府",
+    "addressLocality": "南丹市",
+    "streetAddress": "美山町江和田中7"
+  },
+  "telephone": "0771-77-0150",
+  "email": "kurianken75@gmail.com"
+}
+</script>
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/* ---------- 設計値 ---------- */
+:root{
+  /* 色：宵の藍鼠（濃淡）＋障子紙の白＋灯りの色（ボタンのみ） */
+  --color-night:#16232c;
+  --color-dusk:#2b3d49;
+  --color-ink:#1d2b34;
+  --color-ink-sub:#52626d;
+  --color-paper:#eceeeb;
+  --color-white:#fff;
+  --color-on-dark-sub:#bcc8cf;
+  --color-line:#c3cac9;
+  --color-line-dark:#4a5c68;
+  --color-shoji:#f6e8ca;
+  --color-accent:#ecb95f;
+  --color-accent-hover:#f4cd84;
+  --color-on-accent:#1a2229;
+  /* フォント */
+  --font-heading:"Zen Antique","Hiragino Mincho ProN","Yu Mincho",serif;
+  --font-body:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;
+  --size-xl:44px;
+  --size-l:32px;
+  --size-h2:28px;
+  --size-h3:24px;
+  --size-body:16px;
+  --size-note:12px;
+  /* 余白・角丸 */
+  --gutter:20px;
+  --section:96px;
+  --radius:2px;
+  --bar:56px;
+  --photo-tone:saturate(.62) contrast(1.05);
+}
+@media (min-width:768px){
+  :root{--size-xl:56px;--size-l:40px;--size-h2:32px;--gutter:40px;--section:120px}
+}
+
+/* ---------- 基本 ---------- */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--color-paper);color:var(--color-ink);font:400 var(--size-body)/1.8 var(--font-body);overflow-wrap:anywhere;line-break:strict}
+h1,h2,h3,p,dl,dd,address{margin:0;padding:0;font-style:normal}
+a{color:inherit}
+img{display:block;width:100%;height:100%;object-fit:cover;background:var(--color-dusk);filter:var(--photo-tone)}
+h1,h2,h3{font-family:var(--font-heading);font-weight:400;line-height:1.4;letter-spacing:.08em}
+h2{font-size:var(--size-h2)}
+h3{font-size:var(--size-h3)}
+p,dd{text-wrap:pretty;word-break:auto-phrase}
+.phrase{display:inline-block}
+.line{display:block}
+.digits{display:inline-flex;align-items:center;justify-content:center;width:1em;height:1em;writing-mode:horizontal-tb;line-height:1;letter-spacing:0;white-space:nowrap}
+.digits-long{width:1.4em;height:1.2em;margin-inline:0;font-size:.76em}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.container{width:100%;max-width:1100px;margin-inline:auto;padding-inline:var(--gutter)}
+.section{padding-block:var(--section)}
+.section-paper{background:var(--color-paper)}
+.section-night{background:var(--color-night);color:var(--color-white)}
+.section-head{margin-bottom:56px}
+.sub-label{margin-top:16px;font-size:var(--size-note);letter-spacing:.16em;color:var(--color-ink-sub)}
+.section-night .sub-label{color:var(--color-on-dark-sub)}
+
+/* ---------- ボタン ---------- */
+.actions{display:grid;gap:8px}
+.button{display:flex;align-items:center;justify-content:center;min-height:56px;padding:8px 24px;border:1px solid var(--color-accent);border-radius:var(--radius);background:var(--color-accent);color:var(--color-on-accent);font-weight:500;letter-spacing:.08em;text-decoration:none;transition:background-color .2s}
+.button:hover{background:var(--color-accent-hover)}
+.button-line{border-color:currentColor;background:none;color:inherit}
+.button-line:hover{background:rgba(255,255,255,.12)}
+
+/* ---------- ヘッダー ---------- */
+.site-header{position:absolute;inset:0 0 auto;z-index:3;display:flex;align-items:center;justify-content:space-between;height:calc(64px + env(safe-area-inset-top));padding:env(safe-area-inset-top) var(--gutter) 0;color:var(--color-white)}
+.brand{font-family:var(--font-heading);font-size:17px;letter-spacing:.12em}
+.header-tel{display:inline-flex;align-items:center;min-height:44px;font-size:15px;font-weight:500;letter-spacing:.08em;text-underline-offset:8px;text-decoration-thickness:1px}
+@media (min-width:1024px){.site-header{height:88px;padding-inline:64px}.brand{font-size:20px}}
+
+/* ---------- ファーストビュー：山の夜に、灯りがひとつ ---------- */
+.hero{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:100vh;min-height:100svh;overflow:hidden;isolation:isolate;background:var(--color-night);color:var(--color-white)}
+.hero-photo{position:absolute;inset:0 0 24%;z-index:-2;overflow:hidden}
+.hero-photo img{object-position:44% 50%;background:var(--color-night);animation:slow-zoom 20s ease-out both}
+.hero-photo::after{content:"";position:absolute;inset:0 0 -1px;background:linear-gradient(180deg,rgba(22,35,44,.64) 0,rgba(22,35,44,.4) 48%,var(--color-night) 100%)}
+@keyframes slow-zoom{from{transform:scale(1)}to{transform:scale(1.08)}}
+.hero-title{position:absolute;top:calc(72px + env(safe-area-inset-top));right:var(--gutter);display:flex;flex-direction:row-reverse;gap:16px;writing-mode:horizontal-tb}
+.hero-name{display:flex;flex-direction:row-reverse;align-items:flex-start;gap:8px;line-height:1}
+.hero-name span{writing-mode:vertical-rl}
+.hero-main{font-size:min(26vw,14svh);letter-spacing:.02em}
+.hero-kind{padding-top:8px;font-size:min(4.6vw,2.6svh);letter-spacing:.24em}
+.hero-copy{padding-top:8px;writing-mode:vertical-rl;font-family:var(--font-heading);font-size:min(6.2vw,3.4svh);line-height:1.7;letter-spacing:.12em}
+.hero-copy .line:nth-child(2){padding-top:1em}
+.hero-copy .line:nth-child(3){padding-top:2em}
+.hero-house{width:128%;margin:0 -14% -16px}
+.house{display:block;width:100%;height:auto;overflow:visible}
+.hero-text{position:relative;padding:0 var(--gutter) calc(24px + env(safe-area-inset-bottom));background:var(--color-night)}
+.hero-sub{margin-bottom:16px}
+@media (max-width:767px) and (max-height:700px){.hero-title{top:64px}.hero-main{font-size:min(24vw,12.5svh)}.hero-copy{font-size:min(5.6vw,3.1svh)}.hero-house{width:104%;margin-inline:-2%}}
+@media (max-width:767px) and (max-height:620px){.hero-text{padding-bottom:16px}.hero-sub{margin-bottom:8px;font-size:16px;line-height:1.6}}
+
+/* 家の絵 */
+.ground,.bush{fill:var(--color-night)}
+.wall{fill:#0e181f}
+.entrance{fill:#080f14}
+.pillar{fill:#1b2932}
+.veranda{fill:#3a4c58}
+.eaves{fill:#5a6b76}
+.ridge{fill:#465965}
+.seams{fill:none;stroke:#0f1a21;stroke-width:1.2;opacity:.7}
+.shoji .paper{fill:#22323c}
+.lattice{fill:none;stroke:#0e181f;stroke-width:1.6}
+.board{fill:#17242d}
+.is-lit .paper{fill:var(--color-shoji);animation:light-on 1.4s ease-out calc(.9s + var(--turn) * .3s) both}
+.is-lit .lattice{stroke:#5b4a30}
+.glow,.spill{animation:glow-on 2.4s ease-out 1.2s both}
+.spill{fill:url(#spill-tone)}
+@keyframes light-on{from{fill:#22323c}to{fill:var(--color-shoji)}}
+@keyframes glow-on{from{opacity:0}to{opacity:1}}
+
+@media (min-width:768px){
+  .hero-title{gap:24px}
+  .hero-main{font-size:min(20vw,15svh)}
+  .hero-kind{font-size:22px}
+  .hero-copy{font-size:32px}
+  .hero-house{width:112%;margin-inline:-6%}
+  .hero-text{padding-bottom:40px}
+  .hero-text .actions{grid-template-columns:1fr 1fr;gap:16px}
+}
+@media (min-width:1024px){
+  .hero-photo{inset:0 0 8%}
+  .hero-photo img{object-position:50% 50%}
+  .hero-photo::after{background:linear-gradient(180deg,rgba(22,35,44,.6) 0,rgba(22,35,44,.24) 48%,var(--color-night) 100%)}
+  .hero-title{top:104px;right:64px;gap:40px}
+  .hero-main{font-size:min(15vw,17svh)}
+  .hero-kind{font-size:26px}
+  .hero-copy{font-size:min(3vw,4.6svh)}
+  .hero-house{width:min(68vw,124svh);margin:0 0 24px -3vw}
+  .hero-text{position:absolute;right:64px;bottom:56px;width:320px;padding:0;background:none}
+  .hero-text .actions{grid-template-columns:1fr;gap:8px}
+  .hero::after{content:"";position:absolute;inset:auto 0 0;z-index:-1;height:12%;background:var(--color-night)}
+}
+
+/* ---------- 選ばれる理由：縦書きの見出しを、写真の脇に ---------- */
+.reason-item+.reason-item{margin-top:80px}
+.reason-photo{overflow:hidden;aspect-ratio:3/2;margin-inline:calc(var(--gutter) * -1)}
+.reason-text{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto 1fr;column-gap:32px;margin-top:24px}
+.reason-number{display:flex;align-items:center;gap:16px;margin-bottom:16px;font-family:var(--font-heading);font-size:20px;line-height:1;color:var(--color-ink-sub)}
+.reason-number::after{content:"";flex:1;height:1px;background:var(--color-line)}
+.reason-text h3{grid-area:1/2/3/3;writing-mode:vertical-rl;line-height:1.6;white-space:nowrap}
+.reason-text h3 .line+.line{padding-top:1em}
+@media (min-width:768px){
+  .reason-item{display:grid;grid-template-columns:2fr 1fr;gap:40px}
+  .reason-item+.reason-item{margin-top:120px}
+  .reason-photo{margin-inline:0}
+  .reason-text{display:flex;flex-direction:column;margin-top:0}
+  .reason-text h3{order:1;align-self:flex-end;margin-bottom:24px}
+  .reason-body{order:2;margin-top:auto}
+  .reason-item:nth-of-type(even){grid-template-columns:1fr 2fr}
+  .reason-item:nth-of-type(even) .reason-photo{order:2}
+}
+@media (min-width:1024px){
+  .reason-item{gap:64px}
+  .reason-text h3{font-size:var(--size-h2)}
+  .reason-photo{margin-left:calc((min(100vw,1100px) - 100vw) / 2 - 40px)}
+  .reason-item:nth-of-type(even) .reason-photo{margin-left:0;margin-right:calc((min(100vw,1100px) - 100vw) / 2 - 40px)}
+  main{overflow-x:clip}
+}
+
+/* ---------- 宿の紹介：灯りのともった障子 ---------- */
+.screen{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:8px;height:480px;margin-inline:calc(var(--gutter) * -1);padding:8px;background:#0b1318}
+.screen-panel{
+  --lattice:rgba(66,52,32,.42);
+  position:relative;margin-bottom:80px;
+  background:
+    repeating-linear-gradient(90deg,transparent 0,transparent calc(33.333% - 1px),var(--lattice) calc(33.333% - 1px),var(--lattice) 33.333%),
+    repeating-linear-gradient(0deg,transparent 0,transparent calc(20% - 1px),var(--lattice) calc(20% - 1px),var(--lattice) 20%),
+    radial-gradient(120% 90% at 50% 64%,#fbf1da 0,var(--color-shoji) 48%,#d9c9a8 100%)}
+.screen-panel::after{content:"";position:absolute;inset:calc(100% + 8px) 0 -80px;background:#1c2932}
+.screen-panel:nth-child(n+3){display:none}
+.screen h2{position:absolute;inset:8px 8px 88px;display:grid;grid-template-columns:1fr 1fr;gap:8px;direction:rtl;color:var(--color-ink);font-size:36px;line-height:1;letter-spacing:.12em;white-space:nowrap}
+.screen h2 .line{direction:ltr;writing-mode:vertical-rl;justify-self:center;padding-top:48px}
+.screen h2 .line+.line{padding-top:96px}
+.stay .sub-label{margin-top:24px}
+.stay-text{margin-top:24px}
+.stay-text p+p{margin-top:16px}
+@media (min-width:768px){
+  .screen{grid-template-columns:repeat(4,1fr);height:560px;margin-inline:0}
+  .screen-panel:nth-child(n+3){display:block}
+  .screen h2{inset-inline:calc(25% + 4px);font-size:44px}
+  .stay-text{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:40px}
+  .stay-text p+p{margin-top:0}
+}
+@media (min-width:1024px){
+  .screen{height:680px;margin-inline:calc((min(100vw,1100px) - 100vw) / 2 - 40px + 64px)}
+  .screen h2{font-size:64px}
+  .screen h2 .line{padding-top:40px}
+  .screen h2 .line+.line{padding-top:88px}
+}
+
+/* ---------- 予約の案内 ---------- */
+.guide{display:grid;gap:56px}
+.guide-item{padding-top:24px;border-top:1px solid var(--color-ink)}
+.guide-item h3{margin-bottom:24px;font-size:18px}
+.guide-name,.guide-tel,.guide-mail{font-family:var(--font-heading);line-height:1.4}
+.guide-name,.guide-tel{margin-bottom:16px;font-size:clamp(36px,11.2vw,48px);letter-spacing:.04em;white-space:nowrap}
+.guide-tel{margin-bottom:0}
+.guide-mail{margin-bottom:16px;font-size:20px}
+.guide a{display:inline-flex;align-items:center;min-height:44px;text-decoration-thickness:1px;text-underline-offset:8px}
+@media (min-width:768px){.guide{grid-template-columns:1fr 1fr;gap:40px}.guide-name,.guide-tel{font-size:44px}}
+@media (min-width:1024px){.guide{grid-template-columns:5fr 7fr;gap:64px}.guide-name,.guide-tel{font-size:72px}.guide-mail{font-size:24px}}
+
+/* ---------- アクセス ---------- */
+.access-grid{display:grid;gap:40px}
+.info-list{align-self:start;border-bottom:1px solid var(--color-line-dark)}
+.info-list div{padding-block:16px;border-top:1px solid var(--color-line-dark)}
+.info-list dt{font-size:14px;color:var(--color-on-dark-sub)}
+.info-list a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px;text-decoration-thickness:1px}
+.access-map{display:block;width:calc(100% + var(--gutter) * 2);height:400px;margin-inline:calc(var(--gutter) * -1);border:0;background:var(--color-dusk)}
+@media (min-width:768px){.access-map{width:100%;height:480px;margin-inline:0}}
+@media (min-width:1024px){.access-grid{grid-template-columns:4fr 8fr;gap:64px}}
+
+/* ---------- よくある質問 ---------- */
+.faq-list{border-top:1px solid var(--color-line)}
+.faq-item{border-bottom:1px solid var(--color-line)}
+.faq-button{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-height:80px;padding:16px 0;border:0;background:none;color:inherit;font:400 18px/1.6 var(--font-heading);letter-spacing:.02em;text-align:left;cursor:pointer}
+.faq-mark{position:relative;flex:none;width:24px;height:24px}
+.faq-mark::before,.faq-mark::after{content:"";position:absolute;left:4px;top:11px;width:16px;height:1px;background:currentColor;transition:transform .3s}
+.faq-mark::after{transform:rotate(90deg)}
+.faq-button[aria-expanded="true"] .faq-mark::after{transform:none}
+.faq-answer{padding:0 40px 24px 0;color:var(--color-ink-sub)}
+@media (min-width:768px){.faq-button{font-size:20px}}
+@media (min-width:1024px){.faq-grid{display:grid;grid-template-columns:5fr 7fr;gap:40px}}
+
+/* ---------- 最終CTA ---------- */
+.final{position:relative;isolation:isolate;display:flex;align-items:flex-start;min-height:760px;padding-block:120px;overflow:hidden;background:var(--color-night);color:var(--color-white)}
+.final-photo{position:absolute;inset:0;z-index:-1}
+.final-photo img{object-position:64% 100%;background:var(--color-night)}
+.final-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,35,44,.56) 0,rgba(22,35,44,.32) 72%,var(--color-night) 100%)}
+.final .sub-label{margin:0 0 24px;color:var(--color-white)}
+.final-copy{margin-bottom:24px;font-size:clamp(30px,9.6vw,40px)}
+.final-lead{margin-bottom:40px}
+.final .actions{gap:16px}
+.final .button{min-height:72px;font-size:18px}
+@media (min-width:768px){
+  .final{align-items:center;min-height:800px}
+  .final-copy{font-size:var(--size-xl)}
+  .final .actions{max-width:656px;grid-template-columns:1fr 1fr}
+}
+
+/* ---------- フッター ---------- */
+.site-footer{padding-block:64px 40px;background:var(--color-night);color:var(--color-white)}
+.footer-name{margin-bottom:16px;font-family:var(--font-heading);font-size:26px;letter-spacing:.12em}
+.site-footer address a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px;text-decoration-thickness:1px}
+.footer-note{margin-top:24px;font-size:14px;color:var(--color-on-dark-sub)}
+.footer-credit{margin-top:40px;padding-top:16px;border-top:1px solid var(--color-line-dark);font-size:var(--size-note);color:var(--color-on-dark-sub)}
+
+/* ---------- スマホ固定バー ---------- */
+.tel-bar{position:fixed;inset:auto 0 0;z-index:10;display:flex;align-items:center;justify-content:center;height:calc(var(--bar) + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);background:var(--color-accent);color:var(--color-on-accent);font-weight:500;letter-spacing:.12em;text-decoration:none;visibility:hidden;transform:translateY(100%);transition:transform .3s,visibility .3s}
+.tel-bar.is-visible{visibility:visible;transform:none}
+.tel-bar:focus-visible{outline-offset:-6px}
+@media (max-width:767px){body{padding-bottom:calc(var(--bar) + env(safe-area-inset-bottom));background:var(--color-night)}}
+@media (min-width:768px){.tel-bar{display:none}}
+
+/* ---------- フェードイン ---------- */
+.js .fade{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease;transition-delay:var(--delay,0s)}
+.js .fade.is-shown{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .js .fade{opacity:1;transform:none;transition:none}
+  .hero-photo img,.is-lit .paper,.glow,.spill{animation:none}
+  .tel-bar,.button,.faq-mark::before,.faq-mark::after{transition:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ヘッダー -->
+<header class="site-header">
+  <p class="brand">農家民宿 久里庵</p>
+  <a class="header-tel" href="tel:0771770150">電話する</a>
+</header>
+
+<main>
+
+  <!-- ファーストビュー -->
+  <section class="hero" id="hero" aria-label="農家民宿 久里庵の紹介">
+    <div class="hero-photo">
+      <img src="https://images.unsplash.com/photo-1469155669032-d47a7c1914d4?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1469155669032-d47a7c1914d4?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1469155669032-d47a7c1914d4?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+        sizes="(max-aspect-ratio:3/2) 150vh, 100vw" width="1600" height="1067" loading="eager" fetchpriority="high"
+        alt="夕暮れの雲が下りる、美山を思わせる杉山の稜線"
+        onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1578554700872-ef0e27c46d37?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+    </div>
+    <div class="hero-house">
+      <svg class="house" viewBox="0 0 800 372" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="roof-tone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#33444f"/><stop offset="1" stop-color="#15212a"/></linearGradient>
+          <radialGradient id="light-tone"><stop offset="0" stop-color="#f7e6c0" stop-opacity=".44"/><stop offset=".6" stop-color="#f7e6c0" stop-opacity=".12"/><stop offset="1" stop-color="#f7e6c0" stop-opacity="0"/></radialGradient>
+          <linearGradient id="spill-tone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e6c0" stop-opacity=".28"/><stop offset="1" stop-color="#f7e6c0" stop-opacity="0"/></linearGradient>
+        </defs>
+        <path class="ground" d="M0 336Q180 322 400 326T800 334V372H0z"/>
+        <path class="wall" d="M112 214H688V326H112z"/>
+        <g class="shoji"><path class="paper" d="M128 242h36v58h-36z"/><path class="lattice" d="M146 242V300M128 257H164M128 271H164M128 286H164"/><path class="board" d="M128 300h36v18h-36z"/></g><g class="shoji"><path class="paper" d="M168 242h36v58h-36z"/><path class="lattice" d="M186 242V300M168 257H204M168 271H204M168 286H204"/><path class="board" d="M168 300h36v18h-36z"/></g><g class="shoji"><path class="paper" d="M592 242h36v58h-36z"/><path class="lattice" d="M610 242V300M592 257H628M592 271H628M592 286H628"/><path class="board" d="M592 300h36v18h-36z"/></g><g class="shoji"><path class="paper" d="M632 242h36v58h-36z"/><path class="lattice" d="M650 242V300M632 257H668M632 271H668M632 286H668"/><path class="board" d="M632 300h36v18h-36z"/></g>
+        <path class="entrance" d="M452 236h112v88h-112z"/><path class="lattice" d="M508 236v88M452 236v88M564 236v88"/>
+        <ellipse class="glow" cx="322" cy="282" rx="250" ry="84" fill="url(#light-tone)"/>
+        <g class="shoji is-lit" style="--turn:0"><path class="paper" d="M228 242h44v58h-44z"/><path class="lattice" d="M250 242V300M228 257H272M228 271H272M228 286H272"/><path class="board" d="M228 300h44v18h-44z"/></g><g class="shoji is-lit" style="--turn:1"><path class="paper" d="M276 242h44v58h-44z"/><path class="lattice" d="M298 242V300M276 257H320M276 271H320M276 286H320"/><path class="board" d="M276 300h44v18h-44z"/></g><g class="shoji is-lit" style="--turn:2"><path class="paper" d="M324 242h44v58h-44z"/><path class="lattice" d="M346 242V300M324 257H368M324 271H368M324 286H368"/><path class="board" d="M324 300h44v18h-44z"/></g><g class="shoji is-lit" style="--turn:3"><path class="paper" d="M372 242h44v58h-44z"/><path class="lattice" d="M394 242V300M372 257H416M372 271H416M372 286H416"/><path class="board" d="M372 300h44v18h-44z"/></g>
+        <path class="pillar" d="M112 214h9v112h-9zM206 214h10v112h-10zM428 214h10v112h-10zM578 214h9v112h-9zM679 214h9v112h-9z"/>
+        <path class="veranda" d="M196 319H444v7H196zM214 326h6v8h-6zM424 326h6v8h-6z"/>
+        <path fill="url(#roof-tone)" d="M288 50H512Q568 146 758 208L750 218H50L42 208Q232 146 288 50z"/>
+        <path class="seams" d="M292 58Q193 130 54 214M302 58Q212 130 85 214M312 58Q231 130 116 214M321 58Q249 130 148 214M331 58Q268 130 180 214M341 58Q287 130 211 214M351 58Q306 130 242 214M361 58Q325 130 274 214M371 58Q344 130 306 214M380 58Q362 130 337 214M390 58Q381 130 368 214M400 58Q400 130 400 214M410 58Q419 130 432 214M420 58Q438 130 463 214M429 58Q456 130 494 214M439 58Q475 130 526 214M449 58Q494 130 558 214M459 58Q513 130 589 214M469 58Q532 130 620 214M479 58Q551 130 652 214M488 58Q569 130 684 214M498 58Q588 130 715 214M508 58Q607 130 746 214"/>
+        <path class="eaves" d="M50 216H750L728 230H72z"/>
+        <path class="ridge" d="M276 36H524L518 56H282zM270 30H530V38H270z"/>
+        <path class="spill" d="M222 334H424L470 362H176z"/>
+        <path class="bush" d="M0 372V330Q14 300 40 306Q58 280 86 296Q116 292 120 320Q140 326 142 350L150 372zM800 372V322Q776 288 750 304Q724 286 706 312Q676 312 674 340Q656 350 654 372z"/>
+      </svg>
+    </div>
+    <div class="hero-title">
+      <h1 class="hero-name"><span class="hero-kind">農家民宿 </span><span class="hero-main">久里庵</span></h1>
+      <p class="hero-copy"><span class="line">美山の夜、</span><span class="line">築<span class="digits digits-long">200</span>年の家に</span><span class="line">灯りひとつ。</span></p>
+    </div>
+    <div class="hero-text">
+      <p class="hero-sub"><span class="phrase">かやぶきの里まで車で10分。</span><span class="phrase">江和田中の農家に、1日1組。</span></p>
+      <div class="actions">
+        <a class="button" href="tel:0771770150">電話で問い合わせる</a>
+        <a class="button button-line" href="mailto:kurianken75@gmail.com?subject=%E5%AE%BF%E6%B3%8A%E3%81%AE%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">メールで問い合わせる</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 選ばれる理由 -->
+  <section class="section section-paper" aria-labelledby="reason-title">
+    <div class="container">
+      <div class="section-head fade">
+        <h2 id="reason-title"><span class="phrase">急がない旅に、</span><span class="phrase">ちょうどいい小ささ。</span></h2>
+        <p class="sub-label" lang="en">REASON</p>
+      </div>
+      <article class="reason-item">
+        <div class="reason-photo fade"><img src="https://images.unsplash.com/photo-1546484396-fb3fc6f95f98?q=80&amp;w=1400&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1546484396-fb3fc6f95f98?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1546484396-fb3fc6f95f98?q=80&amp;w=1400&amp;auto=format&amp;fit=crop 1400w"
+        sizes="(min-width:768px) 66vw, 100vw" width="1400" height="933" loading="lazy"
+        alt="黒く色を深めた、古い板の木目"
+        onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1578554700872-ef0e27c46d37?q=80&amp;w=1400&amp;auto=format&amp;fit=crop'"></div>
+        <div class="reason-text fade" style="--delay:.1s">
+          <p class="reason-number">01</p>
+          <h3><span class="line">築<span class="digits digits-long">200</span>年の農家に、</span><span class="line"><span class="digits">1</span>日<span class="digits">1</span>組</span></h3>
+          <p class="reason-body">築200年の農家に泊まる宿です。お迎えするのは、<span class="phrase">1日1組だけ。</span>ほかの組と重ならずに過ごせます。</p>
+        </div>
+      </article>
+      <article class="reason-item">
+        <div class="reason-photo fade"><img src="https://images.unsplash.com/photo-1590422749897-47036da0b0ff?q=80&amp;w=1400&amp;h=933&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.5&amp;fp-z=1"
+        srcset="https://images.unsplash.com/photo-1590422749897-47036da0b0ff?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.5&amp;fp-z=1 800w, https://images.unsplash.com/photo-1590422749897-47036da0b0ff?q=80&amp;w=1400&amp;h=933&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.5&amp;fp-z=1 1400w"
+        sizes="(min-width:768px) 66vw, 100vw" width="1400" height="933" loading="lazy"
+        alt="やわらかな光のなかで重なる、白い焼きもののカップ"
+        onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1546484396-fb3fc6f95f98?q=80&amp;w=1400&amp;auto=format&amp;fit=crop'"></div>
+        <div class="reason-text fade" style="--delay:.1s">
+          <p class="reason-number">02</p>
+          <h3><span class="line">定員<span class="digits">4</span>名の、</span><span class="line">小さな宿</span></h3>
+          <p class="reason-body">定員は4名。家族や友人と、顔のそろう人数です。宿主は、髙橋さん夫婦です。</p>
+        </div>
+      </article>
+      <article class="reason-item">
+        <div class="reason-photo fade"><img src="https://images.unsplash.com/photo-1578554700872-ef0e27c46d37?q=80&amp;w=1400&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1578554700872-ef0e27c46d37?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1578554700872-ef0e27c46d37?q=80&amp;w=1400&amp;auto=format&amp;fit=crop 1400w"
+        sizes="(min-width:768px) 66vw, 100vw" width="1400" height="933" loading="lazy"
+        alt="霧の流れる山と、黒々と立つ杉の森"
+        onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1469155669032-d47a7c1914d4?q=80&amp;w=1400&amp;auto=format&amp;fit=crop'"></div>
+        <div class="reason-text fade" style="--delay:.1s">
+          <p class="reason-number">03</p>
+          <h3><span class="line">かやぶきの里へ、</span><span class="line">車で<span class="digits">10</span>分</span></h3>
+          <p class="reason-body">宿があるのは、美山町江和田中。かやぶきの里までは、車で10分です。歩いた日の夜を、同じ美山で。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 宿の紹介 -->
+  <section class="section section-night stay" aria-labelledby="stay-title">
+    <div class="container">
+      <div class="screen fade" id="screen">
+        <span class="screen-panel"></span><span class="screen-panel"></span><span class="screen-panel"></span><span class="screen-panel"></span>
+        <h2 id="stay-title"><span class="line">灯りの下に、</span><span class="line">今夜のひと組。</span></h2>
+      </div>
+      <p class="sub-label" lang="en">STAY</p>
+      <div class="stay-text fade">
+        <p>農家民宿 久里庵は、美山町江和田中にある<span class="phrase">築200年の農家です。</span></p>
+        <p>迎えるのは、宿主の髙橋さん夫婦。<br>泊まるのは、1日1組、4名まで。</p>
+        <p>山里の一軒に、<span class="phrase">ひと組ぶんの</span><span class="phrase">灯りがともります。</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 予約の案内 -->
+  <section class="section section-paper" aria-labelledby="reserve-title">
+    <div class="container">
+      <div class="section-head fade">
+        <h2 id="reserve-title"><span class="phrase">予約は美山ナビ、</span><span class="phrase">質問は宿へ直接。</span></h2>
+        <p class="sub-label" lang="en">RESERVATION</p>
+      </div>
+      <div class="guide">
+        <div class="guide-item fade">
+          <h3>ご予約</h3>
+          <p class="guide-name">美山ナビ</p>
+          <p>美山町の観光情報サイトです。農家民宿 久里庵のページで、ご予約を案内しています。</p>
+        </div>
+        <div class="guide-item fade" style="--delay:.1s">
+          <h3>お問い合わせ</h3>
+          <p class="guide-tel"><a href="tel:0771770150">0771-77-0150</a></p>
+          <p class="guide-mail"><a href="mailto:kurianken75@gmail.com?subject=%E5%AE%BF%E6%B3%8A%E3%81%AE%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">kurianken75@gmail.com</a></p>
+          <p>泊まる前に聞きたいことは、電話かメールでどうぞ。宿がお答えします。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- アクセス -->
+  <section class="section section-night access" aria-labelledby="access-title">
+    <div class="container">
+      <div class="section-head fade">
+        <h2 id="access-title"><span class="phrase">美山町の山里、</span><span class="phrase">江和田中へ。</span></h2>
+        <p class="sub-label" lang="en">ACCESS</p>
+      </div>
+      <div class="access-grid fade">
+        <dl class="info-list">
+          <div><dt>所在地</dt><dd><span class="phrase">京都府南丹市美山町</span><span class="phrase">江和田中7</span></dd></div>
+          <div><dt>電話</dt><dd><a href="tel:0771770150">0771-77-0150</a></dd></div>
+          <div><dt>メール</dt><dd><a href="mailto:kurianken75@gmail.com?subject=%E5%AE%BF%E6%B3%8A%E3%81%AE%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">kurianken75@gmail.com</a></dd></div>
+          <div><dt>地図</dt><dd><a href="https://maps.google.com/maps?q=%E4%BA%AC%E9%83%BD%E5%BA%9C%E5%8D%97%E4%B8%B9%E5%B8%82%E7%BE%8E%E5%B1%B1%E7%94%BA%E6%B1%9F%E5%92%8C%E7%94%B0%E4%B8%AD7+%E8%BE%B2%E5%AE%B6%E6%B0%91%E5%AE%BF%E4%B9%85%E9%87%8C%E5%BA%B5" target="_blank" rel="noopener">Googleマップで開く</a></dd></div>
+        </dl>
+        <iframe class="access-map" src="https://maps.google.com/maps?q=%E4%BA%AC%E9%83%BD%E5%BA%9C%E5%8D%97%E4%B8%B9%E5%B8%82%E7%BE%8E%E5%B1%B1%E7%94%BA%E6%B1%9F%E5%92%8C%E7%94%B0%E4%B8%AD7+%E8%BE%B2%E5%AE%B6%E6%B0%91%E5%AE%BF%E4%B9%85%E9%87%8C%E5%BA%B5&amp;output=embed" title="農家民宿 久里庵（京都府南丹市美山町江和田中7）の地図" loading="lazy" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- よくある質問 -->
+  <section class="section section-paper" aria-labelledby="faq-title">
+    <div class="container faq-grid">
+      <div class="section-head fade">
+        <h2 id="faq-title"><span class="phrase">出かける前に、</span><span class="phrase">知っておきたいこと。</span></h2>
+        <p class="sub-label" lang="en">QUESTION</p>
+      </div>
+      <div class="faq-list fade">
+        <div class="faq-item">
+          <h3><button class="faq-button" type="button" aria-expanded="true" aria-controls="faq-1">どうやって予約しますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-1"><p>「美山ナビ」の宿のページからご予約ください。分からないことは、宿が電話とメールでお答えします。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-button" type="button" aria-expanded="true" aria-controls="faq-2">かやぶきの里は近いですか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-2"><p>はい、車で10分です。宿は、かやぶきの里と同じ美山町の江和田中にあります。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-button" type="button" aria-expanded="true" aria-controls="faq-3">何人まで泊まれますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-3"><p>4名までです。定員4名の小さな宿だからです。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-button" type="button" aria-expanded="true" aria-controls="faq-4">ほかのお客さんと一緒になりますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-4"><p>いいえ、なりません。お迎えするのは、1日1組だけです。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最終CTA -->
+  <section class="final" aria-labelledby="final-title">
+    <div class="final-photo"><img src="https://images.unsplash.com/photo-1655121522771-2a84f9c085e5?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1655121522771-2a84f9c085e5?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1655121522771-2a84f9c085e5?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+        sizes="(max-aspect-ratio:3/2) 130vh, 100vw" width="1600" height="1067" loading="lazy"
+        alt="杉の影の上に広がる、天の川の夜空"
+        onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1469155669032-d47a7c1914d4?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'"></div>
+    <div class="container fade">
+      <p class="sub-label" lang="en">CONTACT</p>
+      <h2 class="final-copy" id="final-title"><span class="phrase">美山の夜、</span><br><span class="phrase">築200年の家に</span><span class="phrase">灯りひとつ。</span></h2>
+      <p class="final-lead"><span class="phrase">泊まりたい日や、気になることを。</span><span class="phrase">宿がお答えします。</span></p>
+      <div class="actions">
+        <a class="button" href="tel:0771770150">電話で問い合わせる</a>
+        <a class="button button-line" href="mailto:kurianken75@gmail.com?subject=%E5%AE%BF%E6%B3%8A%E3%81%AE%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">メールで問い合わせる</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- フッター -->
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-name">農家民宿 久里庵</p>
+    <address>
+      京都府南丹市美山町江和田中7<br>
+      <a href="tel:0771770150">0771-77-0150</a><br>
+      <a href="mailto:kurianken75@gmail.com?subject=%E5%AE%BF%E6%B3%8A%E3%81%AE%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">kurianken75@gmail.com</a>
+    </address>
+    <p class="footer-note"><span class="phrase">このサイトは農家民宿 久里庵の紹介ページです。</span><span class="phrase">写真と絵はイメージです。</span></p>
+    <p class="footer-credit">このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+  </div>
+</footer>
+
+<!-- スマホ固定バー -->
+<a class="tel-bar" id="tel-bar" href="tel:0771770150">電話する</a>
+
+<script>
+(function(){
+  // よくある質問：JavaScriptが動くときだけ閉じておく
+  document.querySelectorAll('.faq-button').forEach(function(button){
+    var answer=document.getElementById(button.getAttribute('aria-controls'));
+    function set(open){button.setAttribute('aria-expanded',open);answer.hidden=!open}
+    set(false);
+    button.addEventListener('click',function(){set(answer.hidden)});
+  });
+  var fades=document.querySelectorAll('.fade'),bar=document.getElementById('tel-bar');
+  if(!('IntersectionObserver' in window)){
+    fades.forEach(function(el){el.classList.add('is-shown')});
+    bar.classList.add('is-visible');
+    return;
+  }
+  // スクロールに合わせたフェードイン
+  var fadeObserver=new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){entry.target.classList.add('is-shown');fadeObserver.unobserve(entry.target)}
+    });
+  },{rootMargin:'0px 0px -8% 0px'});
+  fades.forEach(function(el){fadeObserver.observe(el)});
+  // ファーストビューを過ぎたら固定バーを出す
+  new IntersectionObserver(function(entries){
+    bar.classList.toggle('is-visible',!entries[entries.length-1].isIntersecting);
+  }).observe(document.getElementById('hero'));
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
